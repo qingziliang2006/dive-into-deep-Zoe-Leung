@@ -1,0 +1,47 @@
+<!DOCTYPE html><html><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width">
+<title>Into the Deep | Zoe Leung</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&family=Orbitron:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<video autoplay muted loop id="surfaceVideo"><source src="assets/sea.mp4"></video>
+<div class="overlay" id="surfaceOverlay">
+  <h1>Listen to the Ocean</h1>
+  <p class="sub">beneath stillness, something remembers</p>
+  <button id="diveButton">Descend</button>
+</div>
+
+<video id="deepVideo" muted loop><source src="assets/deepsea.mp4"></video>
+
+<div id="deepOverlay" class="overlay hidden">
+  <div class="light"></div>
+
+  <div id="textLayer">
+    <h1 class="title">THE DEEP REMEMBERS</h1>
+    <p class="subtitle">drift beyond light, where silence learns your name</p>
+    <p id="narrativeLine"></p>
+    <div class="keywords">
+      <a data-page="salt">salt</a> •
+      <a data-page="memory">memory</a> •
+      <a data-page="depth">depth</a> •
+      <a data-page="weight">weight</a>
+    </div>
+  </div>
+
+  <img src="assets/animal1.png" class="creature swim dolphin" id="dolphin">
+  <img src="assets/animal2.png" class="creature swim fish" id="fish">
+  <img src="assets/fish.png" class="creature swim smallfish">
+  <img src="assets/fish2.png" class="creature swim smallfish2">
+  <img src="assets/seaturtle.png" class="creature swim turtle">
+  <img src="assets/shark.png" class="creature swim shark">
+</div>
+
+<div id="anatomyOverlay" class="hidden">
+  <img id="anatomyImage"><p id="animalText"></p>
+  <button id="backButton">Back</button>
+</div>
+
+<script src="script.js"></script>
+</body></html>
